@@ -1,16 +1,16 @@
-## Hi there 👋
+# Olá, eu sou o João Paulo 👋
 
-<!--
-**JooJhype/JoojHype** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Engenharia de Software (7º semestre, formatura em julho/2027), no Rio de Janeiro. Procurando estágio em TI, QA ou suporte.
 
-Here are some ideas to get you started:
+## Projetos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Brasa Comercial**: sistema web de gestão para restaurantes (React, Node.js, PostgreSQL, mais de 1.000 testes automatizados). https://brasacomercialpiloto.shardweb.app
+- **Brasa Gestão**: versão desktop para Windows (Electron + SQLite). Repositório: [brasa-gestao](https://github.com/JooJhype/brasa-gestao)
+
+## Tecnologias
+
+JavaScript · React · Node.js · SQL/PostgreSQL · SQLite · Git · Docker · testes automatizados
+
+## Contato
+
+joaopaulocs2001@gmail.com
